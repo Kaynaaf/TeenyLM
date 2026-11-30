@@ -1,0 +1,6 @@
+{
+  "name": "TeenyLM",
+  "description": "Sleek offline-first Material You local AI workbench for hosting, managing, archiving, benchmarking, and interacting with compact language, vision, speech, and tool-calling models on Android 10+ devices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

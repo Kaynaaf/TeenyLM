@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">TeenyLM</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_models">Models</string>
+    <string name="nav_lab">Lab</string>
+    <string name="nav_preferences">Preferences</string>
+    <string name="action_tuning">Tuning</string>
+    <string name="action_conversations">Chat History</string>
+    <string name="action_new_chat">New Chat</string>
+    <string name="action_check_updates">Check Updates</string>
+    <string name="action_import_model">Import File</string>
+    <string name="action_link_folder">Link Folder</string>
+    <string name="status_no_model">No Model Loaded</string>
+    <string name="status_initializing">Initializing Engine…</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_generating">Generating…</string>
+    <string name="cd_attach_image">Attach image for vision analysis</string>
+    <string name="cd_voice_input">Record voice input</string>
+    <string name="cd_send_prompt">Send prompt</string>
+    <string name="cd_stop_generation">Stop generation</string>
+</resources>
